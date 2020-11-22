@@ -1,0 +1,1 @@
+Recipes here are part of a personal project of trying to collection recipes without extra fluff, using by-weight metric measurements and a standard formatting.
